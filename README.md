@@ -36,4 +36,4 @@ BizFlow-AI is an AI-powered ERP and CRM platform designed to help small business
 5. Start the application.
 
 ### Developed By
-Doshi Virtee Malaykumar
+Doshi Virtee
